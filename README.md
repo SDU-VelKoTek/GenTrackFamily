@@ -1,5 +1,7 @@
 This repository provides an overview of GenTrack family, including guidelines and links of source codes of multiple GenTrack versions and variants.
 
+![Overview of GenTrack developments](Overview.jpg)
+
 The developments are divided into different phases:
 
 [Phase 1]

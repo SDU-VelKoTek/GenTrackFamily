@@ -10,7 +10,7 @@ This repository provides an overview of GenTrack family, including guidelines an
 
 [[GenTrack3_Source-code](https://github.com/SDU-VelKoTek/GenTrack3/tree/main)]
 
-[[AutoMOT Source-code](https://github.com/SDU-VelKoTek/AutoMOTEvaluation)]
+[[AutoMOTEvaluation Source-code](https://github.com/SDU-VelKoTek/AutoMOTEvaluation)]
 
 [[SODA Source-code](https://github.com/SDU-VelKoTek/SODA)]
 

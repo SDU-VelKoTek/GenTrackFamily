@@ -6,11 +6,11 @@ This repository provides an overview of GenTrack family, including guidelines an
 
 <h1>Source-code</h1>
 
-[[GenTrack_Source-code](https://github.com/SDU-VelKoTek/GenTrack/tree/main)]
+[[GenTrack Source-code](https://github.com/SDU-VelKoTek/GenTrack/tree/main)]
 
-[[GenTrack2_Source-code](https://github.com/SDU-VelKoTek/GenTrack2/tree/main)] 
+[[GenTrack2 Source-code](https://github.com/SDU-VelKoTek/GenTrack2/tree/main)] 
 
-[[GenTrack3_Source-code](https://github.com/SDU-VelKoTek/GenTrack3/tree/main)]
+[[GenTrack3 Source-code](https://github.com/SDU-VelKoTek/GenTrack3/tree/main)]
 
 [[AutoMOTEvaluation Source-code](https://github.com/SDU-VelKoTek/AutoMOTEvaluation)]
 

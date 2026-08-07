@@ -1,3 +1,5 @@
+<h1>GenTrack: A Modular Hybrid Framework for Consistent Multi-Object Tracking</h1>
+
 This repository provides an overview of GenTrack family, including guidelines and links of source codes of multiple GenTrack versions and variants.
 
 ![Overview of GenTrack developments](Overview.jpg)

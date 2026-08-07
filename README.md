@@ -32,7 +32,7 @@ The developments are divided into different phases:
 
 <h1>Publications</h1>
 
-**_Documents released for GenTrack Family:_**
+**_Documents released:_**
 
 [1] Toan Van Nguyen, Rasmus Gjerlund K. Christiansen, Dirk Kraft, and Leon Bodenhagen, "_GenTrack: A New Generation of Multi-Object Tracking_," arXiv:2510.24399, 2025. _Available at_: [[GenTrack Preprint](
 https://doi.org/10.48550/arXiv.2510.24399)]  

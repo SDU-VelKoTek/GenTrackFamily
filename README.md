@@ -1,6 +1,8 @@
 <h1>GenTrack: A Modular Hybrid Framework for Consistent Multi-Object Tracking</h1>
 
-This repository provides an overview of GenTrack family, including guidelines and links of source codes of multiple GenTrack versions and variants.
+This repository presents an overview of the source code released for GenTrack family, including multiple GenTrack versions, tracking evaluation tools, and custom implementations of other fully online and real-time trackers to facilitate reproducibility and future development. The GenTrack source code and the implementations of accompanying trackers are designed for practical deployment, supporting fully online operation in real-world scenarios. The tracking evaluation code is provided separately to ensure modularity and ease of use. The released GenTrack framework is lightweight, with minimal dependencies, and includes variants optimized for debugging, real-time execution, and ablation studies. Both GenTrack and the accompanying tracker implementations are configured to run across Ubuntu and Windows environments without requiring platform-specific local configurations, enabling straightforward adaptation and customization for diverse applications.
+
+<h1>GenTrack Development</h1>
 
 ![Overview of GenTrack developments](Overview.jpg)
 
@@ -16,7 +18,7 @@ This repository provides an overview of GenTrack family, including guidelines an
 
 [[SODA Source-code](https://github.com/SDU-VelKoTek/SODA)]
 
-<h1>Developments</h1>
+<h1>Descriptions</h1>
 
 The developments are divided into different phases:
 

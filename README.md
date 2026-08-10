@@ -42,7 +42,7 @@ The details related to repositories are provided along with their source-code, a
 
 - Step 2: You can git and try with [[SODA Source-code](https://github.com/SDU-VelKoTek/SODA)] because the source-code in this repository is clean-up, and a lightweight tracking evaluation is provided which straightforward to run, making the developments faster.
 
-- Step 3: Try with [[AutoMOTEvaluation Source-code](https://github.com/SDU-VelKoTek/AutoMOTEvaluation)]. This repository is configured to run in the same manner with online camera livestream, loading detector, predict detections, passes through the trackers, and evaluates performance. It requires greater resources. Besides, the configuration supports auto tracking performance for multi trackers, and many other options are provided, making it more complicated than [[SODA Source-code](https://github.com/SDU-VelKoTek/SODA)] to start with.      
+- Step 3: Try with [[AutoMOTEvaluation Source-code](https://github.com/SDU-VelKoTek/AutoMOTEvaluation)]. This repository is configured to run in the same manner with online camera livestream, loading detector, predicting detections, passing through the trackers, and evaluating performance. It requires greater resources. Besides, the configuration supports auto tracking performance for multi trackers, and many other options, making it more complicated than [[SODA Source-code](https://github.com/SDU-VelKoTek/SODA)] to start with.      
 
 <h1>Publications</h1>
 

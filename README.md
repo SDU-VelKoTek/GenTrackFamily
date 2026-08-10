@@ -36,7 +36,7 @@ The details related to repositories are provided along with their source-code, a
 
 [5] [SODA Source-code]: This repository offers source-code reference implementations of SODA (novel track-to-detection association methods proposed within GenTrack family), re-construction of GenTrack variants, named as GenTrack-SODA methods, as well as standardize the state interfaces of GenTrack trackers, several KFC-SODA (Kalman Filter Cascade SODA) trackers, and a lightweight tracking evaluation, leveraging detections provided by TrackTrack (pickle files). In this repository, states of input detections and track outputs of GenTrack variants are standardized to be equivalent to other real-time online trackers. This repository removed scalar functions of modules, and provided better configurations for real-world executions. The detections are loaded from saved files, but not online predicted using detectors as in [[AutoMOTEvaluation Source-code](https://github.com/SDU-VelKoTek/AutoMOTEvaluation)].     
 
-<h1>Get Started</h1>
+<h1>Getting Started</h1>
 
 - Step 1: You can quickly run [[GenTrack Source-code](https://github.com/SDU-VelKoTek/GenTrack/tree/main)] to have initiatives, and then try to replace genTrack.py in [[GenTrack Source-code](https://github.com/SDU-VelKoTek/GenTrack/tree/main)] by equivalent files in [[GenTrack2 Source-code](https://github.com/SDU-VelKoTek/GenTrack2/tree/main)] and [[GenTrack3 Source-code](https://github.com/SDU-VelKoTek/GenTrack3/tree/main)] to see the differences. The source-code of GenTrack is with minimal dependencies, so you can quickly git and run following the guidelines in provided repositories.
 

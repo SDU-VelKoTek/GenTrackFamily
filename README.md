@@ -12,17 +12,17 @@ GenTrack versions are provided in separate repositories. For reproducibility, th
 
 <h1>Source-Code Repositories</h1>
 
-[1] [[GenTrack Source-code](https://github.com/SDU-VelKoTek/GenTrack/tree/main)]:
+[1] [[GenTrack Source-code](https://github.com/SDU-VelKoTek/GenTrack/tree/main)]: This repository provides source-code reference implementation of GenTrack baseline variants - GenTrack Simple, Strengthen, and Super. This repository also provides custom settings for other tracker (SORT, Deep-SORT, ByteTrack, BoT-SORT, OC-SORT, SMILEtrack, and ConfTrack) implementations. Some additional scripts are also provided for debugging.  
 
-[2] [[GenTrack2 Source-code](https://github.com/SDU-VelKoTek/GenTrack2/tree/main)]: 
+[2] [[GenTrack2 Source-code](https://github.com/SDU-VelKoTek/GenTrack2/tree/main)]: This repository provides a source-code reference implementation of GenTrack2, with concentrations on handling occlusions and smooth trajectories. Here, a new scheme for updating weak tracks is proposed. Besides, a velocity regression is conducted to deal with noises during tracking.  
 
-[3] [[GenTrack3 Source-code](https://github.com/SDU-VelKoTek/GenTrack3/tree/main)]:
+[3] [[GenTrack3 Source-code](https://github.com/SDU-VelKoTek/GenTrack3/tree/main)]: This repository provides a source-code reference implementation of GenTrack3, with concentrations on handling scalable numbers of targets, and reduce latencies to approach real-time runtimes. Here, vectorized versions are provided to reduce the latencies of processings. Furthermore, a clustering-based tracklet-detection is proposed, which can be leveraged for group tracking. GenTrack3 also provides a tentative version to handle track initiation in another approach, as well as a reference implementation guiding how to switch appearance representation between HoG descriptors and other appearance representation (such as DINO).
 
-[4] [[AutoMOTEvaluation Source-code](https://github.com/SDU-VelKoTek/AutoMOTEvaluation)]:
+[4] [[AutoMOTEvaluation Source-code](https://github.com/SDU-VelKoTek/AutoMOTEvaluation)]: This repository present a configurable benchmark framework for running and evaluating multiple multi-object tracking algorithms on MOT-style datasets under fair and comparable configurations. The pipeline is configured in the same manner of a fully online tracker. 
 
-[5] [[SODA Source-code](https://github.com/SDU-VelKoTek/SODA)]:
+[5] [[SODA Source-code](https://github.com/SDU-VelKoTek/SODA)]: This repository provides a clean source-code of GenTrack variants, with better configurations to adapt real-world applications. Besides, several KFC-SODA (Kalman Filter Cascade SODA) trackers are provided by cascading Kalman filter-based state prediction of some other trackers, and SODA, providing more variants for ablation study. It is noted that SODA includes novel track-to-detection association methods proposed within GenTrack family. This repository also provides a lightweight tracking evaluation, supporting debugging and developments. 
 
-<h1>Descriptions</h1>
+<h1>Notes</h1>
 
 The developments are divided into different phases:
 

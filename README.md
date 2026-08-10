@@ -2,9 +2,13 @@
 
 This repository presents an overview of the source code released for GenTrack family, including multiple GenTrack versions, tracking evaluation tools, and custom implementations of other fully online and real-time trackers to facilitate reproducibility and future development. The GenTrack source code and the implementations of accompanying trackers are designed for practical deployment, supporting fully online operation in real-world scenarios. The tracking evaluation code is provided separately to ensure modularity and ease of use. The released GenTrack framework is lightweight, with minimal dependencies, and includes variants optimized for debugging, real-time execution, and ablation studies. Both GenTrack and the accompanying tracker implementations are configured to run across Ubuntu and Windows environments without requiring platform-specific local configurations, enabling straightforward adaptation and customization for diverse applications.
 
-<h1>GenTrack Development</h1>
+<h1>GenTrack Implementation</h1>
+
+GenTrack has been developed through three successive versions: GenTrack, GenTrack2, and GenTrack3, as summarized in the below figure. The GenTrack serves as the baseline, including three variants with disabled modules are indicated by dashed rectangles and ellipses. GenTrack2 and GenTrack3 extends the baseline by adding alternative methods for different modules within the proposed framework.
 
 ![Overview of GenTrack developments](Overview.jpg)
+
+GenTrack versions are provided in separate repositories. For reproducibility, the GenTrack repository also provides our custom implementations of other online real-time trackers alongside the GenTrack source code, with each tracker configured independently.
 
 <h1>Source-code</h1>
 

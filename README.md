@@ -40,7 +40,7 @@ The details related to repositories are provided along with their source-code, a
 
 - Step 1: You can quickly run [[GenTrack Source-code](https://github.com/SDU-VelKoTek/GenTrack/tree/main)] to have initiatives, and then try to replace genTrack.py in [[GenTrack Source-code](https://github.com/SDU-VelKoTek/GenTrack/tree/main)] by equivalent files in [[GenTrack2 Source-code](https://github.com/SDU-VelKoTek/GenTrack2/tree/main)] and [[GenTrack3 Source-code](https://github.com/SDU-VelKoTek/GenTrack3/tree/main)] to see the differences. The source-code of GenTrack is with minimal dependencies, so you can quickly git and run following the guidelines in provided repositories.
 
-- Step 2: You can git and try with [[SODA Source-code](https://github.com/SDU-VelKoTek/SODA)] because the source-code in this repository is clean-up, and a lightweight tracking evaluation is provided which is straightforward to run, making the developments faster.
+- Step 2: You can git and try with [[SODA Source-code](https://github.com/SDU-VelKoTek/SODA)] because the source-code in this repository is clean-up, and a lightweight tracking evaluation is provided which is straightforward to set-up and run, making the developments faster.
 
 - Step 3: Try with [[AutoMOTEvaluation Source-code](https://github.com/SDU-VelKoTek/AutoMOTEvaluation)]. This repository is configured to run in the same manner with online camera livestream, loading detector, predicting detections, passing through the trackers, and evaluating performance. It requires greater resources. Besides, the configuration supports auto tracking performance for multi trackers, and many other options, making it more complicated than [[SODA Source-code](https://github.com/SDU-VelKoTek/SODA)] to start with.      
 

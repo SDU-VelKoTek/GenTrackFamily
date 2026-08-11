@@ -38,7 +38,7 @@ The details related to repositories are provided along with their source-code, a
 
 <h1>Getting Started</h1>
 
-The software settings of [[GenTrack Source-code](https://github.com/SDU-VelKoTek/GenTrack/tree/main)] and [[SODA Source-code](https://github.com/SDU-VelKoTek/SODA)] are similar. If you don't want to spend time to debug everything in detail, you may skip "Step 1" and immediately work with the source-code in the "Step 2".
+The software settings of [[GenTrack Source-code](https://github.com/SDU-VelKoTek/GenTrack/tree/main)] and [[SODA Source-code](https://github.com/SDU-VelKoTek/SODA)] are similar. If you don't want to spend time to debug everything in detail, you may skip "Step 1" and immediately work with the source-code of GenTrack and lightweight tracking evaluation in the "Step 2".
 
 - Step 1: You can quickly run [[GenTrack Source-code](https://github.com/SDU-VelKoTek/GenTrack/tree/main)] to have initiatives, and then try to replace genTrack.py in [[GenTrack Source-code](https://github.com/SDU-VelKoTek/GenTrack/tree/main)] by equivalent files in [[GenTrack2 Source-code](https://github.com/SDU-VelKoTek/GenTrack2/tree/main)] and [[GenTrack3 Source-code](https://github.com/SDU-VelKoTek/GenTrack3/tree/main)] to see the differences. The source-code of GenTrack is with minimal dependencies, so you can quickly git and run following the guidelines in provided repositories. The scalar functions in these versions are more readable but higher latencies.
 

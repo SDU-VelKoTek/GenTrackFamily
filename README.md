@@ -38,6 +38,8 @@ The details related to repositories are provided along with their source-code, a
 
 <h1>Getting Started</h1>
 
+If you don't want to spend time to debug everything in detail, you may skip "Step 1" and immediately work with the source-code in the "Step 2".
+
 - Step 1: You can quickly run [[GenTrack Source-code](https://github.com/SDU-VelKoTek/GenTrack/tree/main)] to have initiatives, and then try to replace genTrack.py in [[GenTrack Source-code](https://github.com/SDU-VelKoTek/GenTrack/tree/main)] by equivalent files in [[GenTrack2 Source-code](https://github.com/SDU-VelKoTek/GenTrack2/tree/main)] and [[GenTrack3 Source-code](https://github.com/SDU-VelKoTek/GenTrack3/tree/main)] to see the differences. The source-code of GenTrack is with minimal dependencies, so you can quickly git and run following the guidelines in provided repositories. The scalar functions in these versions are more readable but higher latencies.
 
 - Step 2: You can git and try with [[SODA Source-code](https://github.com/SDU-VelKoTek/SODA)] because the source-code in this repository is clean-up, and a lightweight tracking evaluation is provided which is straightforward to set-up and run, making the developments faster. The states of detection inputs and track outputs of GenTrack in this repository are standardized same as other online real-time trackers, reducing confusions when you test different trackers. The source-code in this repository is therefore recommended to used by then.

@@ -54,7 +54,7 @@ https://doi.org/10.48550/arXiv.2510.24399)]
 [2] Toan Van Nguyen, Rasmus Gjerlund K. Christiansen, Dirk Kraft, and Leon Bodenhagen, "_GenTrack2: An Improved Hybrid Approach for Multi-Object Tracking_," arXiv:2510.24410, 2025. _Available at_: [[GenTrack2 Preprint](
 https://doi.org/10.48550/arXiv.2510.24410)] 
 
-[3] Toan Van Nguyen, Rasmus Gjerlund K. Christiansen, Dirk Kraft, and Leon Bodenhagen, "_GenTrack3: Hybrid Stochastic–Deterministic Online Multi-Object Tracking with Cluster-Aware Association_," 2026. _Available at_: [**GenTrack3_Preprint (Coming soon)**]
+[3] Toan Van Nguyen, Rasmus Gjerlund K. Christiansen, Dirk Kraft, and Leon Bodenhagen, "_GenTrack3: Hybrid Stochastic–Deterministic Online Multi-Object Tracking with Cluster-Aware Association_," 2026. _Available at_: [[GenTrack3 Preprint](https://arxiv.org/abs/2608.09581)]
 
 [4] Rasmus Gjerlund K. Christiansen, Toan Van Nguyen, Leon Bodenhagen, and Dirk Kraft, "_AutoMOTEvaluation_," 2026. _Available at_: [[AutoMOT Source-code](https://github.com/SDU-VelKoTek/AutoMOTEvaluation)]
 
